@@ -1,0 +1,30 @@
+{
+  "name": "deep-space-3d",
+  "version": "0.2.0",
+  "description": "DEEP SPACE 3D - Deducción social y terror espacial estrictamente en primera persona (Prototipo WebGL jugable + fuente UE5 C++)",
+  "type": "module",
+  "main": "server/index.mjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:edge": "node build-edge.mjs",
+    "start": "node build.mjs && node server/index.mjs",
+    "dev": "node server/index.mjs",
+    "test": "node tests/verify.mjs",
+    "test:smoke": "node build.mjs && node tests/smoke.mjs",
+    "test:gameplay": "node build.mjs && node tests/gameplay.mjs",
+    "test:impostor": "node build.mjs && node tests/impostor.mjs",
+    "test:cinematics": "node build.mjs && node tests/cinematics.mjs",
+    "test:emotes": "node build.mjs && node tests/emotes_lobby.mjs",
+    "build:standalone": "node build.mjs && node build-standalone.mjs",
+    "test:e2e": "node build.mjs && node tests/smoke.mjs && node tests/gameplay.mjs && node tests/impostor.mjs && node tests/cinematics.mjs && node tests/emotes_lobby.mjs",
+    "test:all": "node build.mjs && node tests/verify.mjs && node tests/smoke.mjs && node tests/gameplay.mjs && node tests/impostor.mjs && node tests/cinematics.mjs && node tests/emotes_lobby.mjs"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "playwright": "^1.49.1",
+    "three": "^0.170.0"
+  }
+}

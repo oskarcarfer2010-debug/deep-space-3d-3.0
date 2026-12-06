@@ -1,0 +1,19 @@
+node_modules/
+public/bundle.js
+public/.seed-*.gz
+public/.seed-server-*.mjs
+screenshots/98_fallo_*.png
+screenshots/99_fallo_*.png
+*.log
+.DS_Store
+
+# UE5 (si se copia ue5/ a un proyecto Unreal)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+.vs/

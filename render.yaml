@@ -1,0 +1,17 @@
+# Despliegue dedicado en Render (Blueprint): estáticos + WebSocket persistente en la misma URL
+# Nota: el plan free de Render duerme el servicio tras ~15 min sin tráfico (~50 s en despertar).
+services:
+  - type: web
+    name: deep-space-3d
+    runtime: docker
+    plan: free
+    region: frankfurt
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: "10000"
